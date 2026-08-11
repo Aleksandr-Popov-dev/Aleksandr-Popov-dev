@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Привет, я Александр Попов
 
-<!--
-**Aleksandr-Popov-dev/Aleksandr-Popov-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**iOS-разработчик** с бэкграундом в бэкенде.  
+Я создаю приложения под Apple экосистему. Клиентскую часть и бекенд пишу самостоятельно.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Мой стек
+
+**Мобильная разработка**
+`Swift` `SwiftUI` `Clean Architecture` `MVVM` `Combine`
+
+**Бэкенд**
+`Python` `FastAPI` `SQLAlchemy` `PostgreSQL`
+
+**Дизайн**
+`Figma`
+
+---
+
+## ⚡️ Что еще стоит знать
+
+- **Бекенд не проблема**: В своих проектах я проектирую БД и пишу API на FastAPI самостоятельно, поэтому могу обсуждать интеграцию с сервером на равных с бекенд-командой.
+- **Дизайн**: Больше внимания уделяю функциональности а не дизайну. Стараюсь придерживаться минималистичности и использовать простую палитру.
+- Работаю соло, поэтому умею доводить продукты до логического конца без внешнего контроля.
+
+---
+
+> ✨ Сейчас я в поиске команды, буду рад принять участие в разработке интересных проектов.
